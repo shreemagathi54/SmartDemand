@@ -1,0 +1,10 @@
+# Runtime dependencies — exact pins (DECISION_LOG D-010, D-013).
+# Verified in Phase 0: Windows (win_amd64) wheels exist for Python 3.12 for all of these.
+# Transitive dependencies are locked in Phase 12 (constraints file for the offline wheelhouse).
+streamlit==1.65.0
+pandas==3.0.5
+numpy==2.5.3
+matplotlib==3.11.2
+openpyxl==3.1.5
+# Charts (Phase 8, D-059). Already installed with Streamlit; pinned because the app imports it directly.
+altair==6.3.0

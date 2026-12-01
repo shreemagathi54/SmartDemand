@@ -1,0 +1,6 @@
+# Normalise line endings; Windows batch files need CRLF.
+* text=auto
+*.bat text eol=crlf
+*.png binary
+*.xlsx binary
+*.db binary

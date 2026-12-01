@@ -1,0 +1,38 @@
+# --- Shop data: NEVER commit (DECISION_LOG D-004, NFR-07) ---
+data/*
+!data/README.md
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+backups/
+*.log
+logs/
+
+# --- Secrets ---
+.streamlit/secrets.toml
+.env
+
+# --- Python / tooling ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# --- Offline packaging artefacts (built, not versioned) ---
+wheelhouse/
+release/
+*.zip
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

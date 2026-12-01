@@ -1,0 +1,16 @@
+# Streamlit configuration (committed; contains no secrets).
+[browser]
+gatherUsageStats = false   # offline use; send no usage statistics
+
+[server]
+port = 8501
+address = "localhost"      # reachable only from this PC
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+# Start-up theme. The full checked palette and the light theme / text sizes are applied at run time
+# from smartshop/ui/palette.py (D-056).
+base = "dark"
+primaryColor = "#2563C9"
